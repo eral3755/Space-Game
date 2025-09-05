@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://bi63rjncepppc"]
+
+[ext_resource type="Script" uid="uid://ci7ykf0cwdfg0" path="res://button.gd" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Button" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_wtcfe")
+center = Vector2(576, 324)
+radius = 300
+use_global = true
+
+[node name="Button2" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_wtcfe")
+center = Vector2(576, 324)
+speed = 0.02
+
+[node name="Button3" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_wtcfe")
+center = Vector2(576, 324)
+radius = 100
+speed = 0.05
+
+[node name="Button4" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
